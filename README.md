@@ -1,14 +1,5 @@
 # **⚠️ IMPORTANT WARNINGS — READ BEFORE PROCEEDING**
 
-## Project files
-
-- [BTF](BTF/) contains the project firmware builds and checksums.
-- [Apps source](apps-test/) and the [apps manual](apps-manual.md) cover the v007 release.
-- [Themes](themes/) holds theme source and artwork. [Patches](patches/) holds the firmware patch sources and experiments.
-- [Tools](tools/) holds the updater, Rust utilities and BTF tools. [References](references/) holds upstream source trees. [Misc](misc/) holds archived downloads and analysis.
-- [Firmware modifications](SV1TSD-The-Mods.md) and its [byte-level manifest](SV1TSD-The-Mods.json) document the build lineage.
-
-
 **⚠️ THERE IS NO GUARANTEE THAT THE FIRMWARE WILL WORK CORRECTLY ON YOUR PARTICULAR RADIO, EVEN IF THE MODEL AND FIRMWARE VERSION APPEAR TO MATCH.**
 
 **⚠️ YOU PROCEED ENTIRELY AT YOUR OWN RISK. YOU ARE RESPONSIBLE FOR VERIFYING YOUR RADIO VERSION, SELECTING THE CORRECT FIRMWARE, MAKING BACKUPS, AND FOLLOWING THE INSTALLATION PROCEDURE.**
@@ -173,11 +164,7 @@ If the radio fails to boot, use its documented recovery flash procedure with the
 
 **IMPORTANT: Recovery is not a guarantee that every failed flash can be repaired. A radio may become unresponsive or unrecoverable. Do not rely on the Recovery function as protection against every possible failure.**
 
-## Verification and test status
-
-The RedOctober and RedOctober Stealth releases passed offline verification and emulated checks for theme selection, theme retention, and startup drawing. The Stealth build also passed emulated checks for keypad and status LED control. v003 through v006 retain the original V0.30 file size and the existing Ultra 02 scan code. v006 passed offline byte checks and emulated tests for the battery percentage, three-second signal peak hold, squelch readout, scan arrow, and update handshake. Compared with v005, the changes are limited to these display features and the About signature. The physical updater and programming cable were outside the scope of these checks. Earlier V0.29 test results do not establish V0.30 hardware compatibility.
-
-The v007 release file is 482,304 bytes. Offline checks covered all 469 programming packets, the updater handshake, boot modes, commercial FM digits, HF AM/USB/LSB, and the Waterfall marker across all four themes. Physical validation of this exact release file is pending.
+## Verification
 
 | Build | Size | SHA-256 |
 | --- | --- | --- |
